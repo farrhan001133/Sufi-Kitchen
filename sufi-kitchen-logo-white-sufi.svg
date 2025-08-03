@@ -1,0 +1,17 @@
+
+<svg width="450" height="120" viewBox="0 0 450 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Transparent background (no rect fill) -->
+
+  <!-- Decorative crescent moon -->
+  <path d="M410 60a20 20 0 1 1 -20 -20a15 15 0 1 0 20 20" fill="#D4AF37"/>
+  <!-- Ornamental underline -->
+  <path d="M20 80 Q110 100 200 80" stroke="#D4AF37" stroke-width="2" fill="none" />
+  <!-- Sufi in white -->
+  <text x="20" y="60" font-family="'Cinzel Decorative', serif" font-size="42" fill="#FFFFFF" letter-spacing="2">
+    Sufi
+  </text>
+  <!-- Kitchen in gold -->
+  <text x="140" y="60" font-family="'Montserrat', sans-serif" font-size="24" fill="#D4AF37" letter-spacing="1">
+    Kitchen
+  </text>
+</svg>
